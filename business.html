@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crafted Simplicity | Wood & Web</title>
+    <style>
+        :root {
+            --bg-color: #F9F6F0;
+            --card-bg: #EFECE6;
+            --text-main: #2C221E;
+            --accent: #C86D51;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 3rem 1rem;
+            background-color: var(--card-bg);
+            border-bottom: 3px solid var(--accent);
+            box-shadow: 0 4px 12px rgba(44, 34, 30, 0.03);
+        }
+        h1 {
+            font-family: serif;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 2rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        .card {
+            background-color: var(--card-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .card-horizontal {
+                flex-direction: row;
+                align-items: center;
+            }
+            .card-horizontal img {
+                width: 45%;
+                object-fit: cover;
+                border-radius: 6px;
+            }
+        }
+        .card img {
+            width: 100%;
+            max-height: 350px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 1rem;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Crafted Simplicity</h1>
+        <p>Handmade Wooden Displays & Custom Web Development</p>
+    </header>
+
+    <div class="container">
+        <!-- Woodwork Section -->
+        <section>
+            <h2>The Woodwork</h2>
+            <div class="grid">
+                <div class="card card-horizontal">
+                    <img src="jewelry-stand.jpg" alt="Minimalist A-Frame Jewelry Stand">
+                    <div>
+                        <h3>Minimalist A-Frame Jewelry Stand</h3>
+                        <p>Crafted from natural plank wood with smooth wood rods. Designed to organize and display your collection beautifully.</p>
+                        <p><strong>Details:</strong> Features multi-tier bars and an integrated dish base for smaller accessories like earings.</p>
+                        <a href="https://wa.me/+26774225174" class="btn">Inquire on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Web Portfolio Section -->
+        <section style="margin-top: 4rem;">
+            <h2>The Web Portfolio</h2>
+            <div class="grid">
+                <div class="card">
+                    <div>
+                        <h3>Custom Landing Pages</h3>
+                        <p>Clean, fast, and responsive websites tailored for your brand, hosted seamlessly on GitHub.</p>
+                        <a href="mailto:kutlomookodi02@gmail.com" class="btn">Get a Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
